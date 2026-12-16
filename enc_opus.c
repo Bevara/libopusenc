@@ -343,7 +343,8 @@ static const GF_FilterCapability OpusEncCaps[] =
 	{
 		CAP_UINT(GF_CAPS_INPUT, GF_PROP_PID_STREAM_TYPE, GF_STREAM_AUDIO),
 		CAP_UINT(GF_CAPS_INPUT, GF_PROP_PID_CODECID, GF_CODECID_RAW),
-		CAP_UINT(GF_CAPS_INPUT, GF_PROP_PID_AUDIO_FORMAT, GF_AUDIO_FMT_S16),
+		/* no sample format here: as a capability, S16 kept 8-bit PCM out, and an
+		 * MP4 file got it as it was. opusenc_configure_pid asks for S16 instead. */
 		CAP_UINT(GF_CAPS_OUTPUT, GF_PROP_PID_STREAM_TYPE, GF_STREAM_AUDIO),
 		CAP_UINT(GF_CAPS_OUTPUT, GF_PROP_PID_CODECID, GF_CODECID_OPUS),
 };
