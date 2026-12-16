@@ -1,6 +1,6 @@
 {
     "name": "libopusenc",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "description": "Opus audio encoder (native libopus)",
     "filters": [
         "encopus"
